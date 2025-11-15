@@ -1,0 +1,5 @@
+TensorFlow  
+scikit-learn  
+pandas  
+numpy  
+Flask
